@@ -6,7 +6,7 @@ I am a software developer interested in building practical web applications and 
 
 ### Technical Skills
 
-- **Programming Languages:** Java, Python, JavaScript, PHP, SQL
+- **Programming Languages:** Python, Java, JavaScript, PHP, SQL
 - **Frontend:** HTML5, CSS3, React.js, Bootstrap, jQuery, AJAX
 - **Backend:** Django, PHP
 - **Database:** MySQL, PostgreSQL
